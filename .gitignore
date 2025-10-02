@@ -1,0 +1,69 @@
+# Thư mục build
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# VS User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code workspace
+.vscode/
+
+# Thư mục cấu hình Visual Studio
+.vs/
+
+# Tạm thời / Cache
+*.cache
+*.log
+*.tlog
+*.pdb
+*.idb
+*.ilk
+
+# Backup & temp files
+*.tmp
+*.bak
+*.swp
+*.sln.ide
+
+# Thư viện phục hồi từ NuGet
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+
+# Các file publish / deploy
+publish/
+*.Publish.xml
+
+# Test results
+[Tt]est[Rr]esult*/
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+# Auto-generated files
+*.Designer.cs
+*.generated.cs
+*.g.i.cs
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Nhiều tool khác
+*.dbmdl
+*.jfm
+*.opendb
+*.mdf
+*.ldf
